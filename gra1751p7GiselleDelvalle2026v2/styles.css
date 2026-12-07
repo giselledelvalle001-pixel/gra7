@@ -1,0 +1,172 @@
+@charset "utf-8";
+body {
+    padding: 0;
+    margin: 0;
+
+
+
+
+
+
+
+
+    background-color: #images/aeropostale background
+.png;
+    background-color: #ccc;
+}
+wrapper {
+    width: 1366px;
+    margin: 0 auto;
+    ;
+    display: block;
+    background-size: cover;
+    background-image: url(images/aeropostale%20background.png);
+    background-repeat: no-repeat;
+    background-position: 70% 6%;
+}
+header {
+    height: 65px;
+    border-bottom: 6px solid #286878;
+    background-color: #377f93;
+}
+#logo {
+    padding-top: 17px;
+    padding-left: 5px;
+    width: auto;
+    height: auto;
+}
+
+footer {
+    padding: 16px;
+    font-size: 12px;
+    color: hsla(0,0%,100%,1.00);
+    background-color: hsla(193,46%,40%,0.55);
+    border-radius: 10px;
+    text-shadow: 1px 0px hsla(0,0%,0%,1.00);
+}
+
+
+h1, h2, h3 {
+    text-align: center;
+    position: relative;
+    font-family: none;
+}
+h1 {
+    font-family: coolvetica, sans-serif;
+    font-size: 50px;
+    color: #3f808e;
+    text-shadow: 3px 1px hsla(0,0%,100%,1.00);
+    position: relative;
+    left: 0px;
+    background-color: #bbd4e1;
+    width: 800px;
+    height: 59px;
+    padding: 10px;
+    border-radius: 8px;
+    margin-left: 275px;
+    border: medium solid #9eb7cc;
+}
+h2 {
+    font-size: 30px;
+    color: hsla(0,0%,100%,1.00);
+    position: relative;
+    background-color: #377f93;
+    width: 800px;
+    padding: 10px;
+    margin-left: 275px;
+    border-radius: 8px;
+    border: medium solid #287086;
+    top: -31px;
+    font-family: "futura-pt-condensed", sans-serif;
+    text-align: center;
+}
+
+h3 {
+    font-family: Constantia, "Lucida Bright", "DejaVu Serif", Georgia, serif;
+    font-size: 15px;
+    padding-top: 5px;
+    margin-top: -40px;
+    text-align: center;
+    position: relative;
+    color: hsla(0,0%,100%,1.00);
+    padding-left: 45px;
+    padding-right: 0px;
+    padding-bottom: 5px;
+    left: 5px;
+}
+section {
+    width: 50%;
+    display: inline-block;
+    padding: 16px;
+    margin-right: -4px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    vertical-align: top;
+    color: #86c2d7;
+    height: 1000px;
+}
+input, select {
+    margin: 16px;
+    padding: 16px;
+    border-radius: 8px;
+    width: 90%;
+    border: thin solid #377f93;
+    background-color: #FFFFFF;
+}
+
+label {
+    display: block;
+    font-family: "futura-pt-condensed", sans-serif;
+    padding: 16px;
+    font-size: 25px;
+    text-align: left;
+    color: #3f808e;
+    font-weight: 600;
+    text-shadow: 1px 1px 0px hsla(0,0%,100%,1.00);
+}
+#tandc_txt {
+    width: auto;
+    margin-left: 16px;
+    margin-top: -24px;
+}
+form {
+    background-color: hsla(190,31%,82%,0.75);
+    width: auto;
+    border-radius: 20px;
+    height: auto;
+    border-color: #a0b7cc;
+    border-style: solid;
+    background-size: auto auto;
+    background-position: 300% 0%;
+}
+
+#salute {
+    width: 25%;
+    display: inline-block;
+    margin-right: -4px;
+}
+#first {
+    width: 72%;
+    display: inline-block;
+    margin-right: -4px;
+}
+#submit_btn {
+    width: 250px;
+    margin: 0 auto;
+    display: block;
+    background-color: #fff;
+    font-family: coolvetica, sans-serif;
+    color: #3f808e;
+    font-size: 30px;
+    text-align: center;
+    position: relative;
+    top: -17px;
+    border-radius: 15px;
+    border: thin solid #377f93;
+}
+#submit_btn:hover {
+    background-color: #3f808e;
+    color: hsla(0,0%,100%,1.00);
+
+}
